@@ -1,0 +1,223 @@
+{
+  "title": "2027 Sprint Calendar",
+  "teams": [
+    "Analysis",
+    "Interaction",
+    "Content",
+    "Collect",
+    "Platform",
+    "Security"
+  ],
+  "sprints": [
+    {
+      "name": "Leonardo",
+      "start": "2026-01-05",
+      "end": "2026-01-18",
+      "weeks": 2,
+      "cycle": 1
+    },
+    {
+      "name": "Michelangelo",
+      "start": "2026-01-19",
+      "end": "2026-02-01",
+      "weeks": 2,
+      "cycle": 1
+    },
+    {
+      "name": "Raphael",
+      "start": "2026-02-02",
+      "end": "2026-02-08",
+      "weeks": 1,
+      "cycle": 1
+    },
+    {
+      "name": "Botticelli",
+      "start": "2026-02-09",
+      "end": "2026-02-22",
+      "weeks": 2,
+      "cycle": 2
+    },
+    {
+      "name": "Caravaggio",
+      "start": "2026-02-23",
+      "end": "2026-03-08",
+      "weeks": 2,
+      "cycle": 2
+    },
+    {
+      "name": "Titian",
+      "start": "2026-03-09",
+      "end": "2026-03-15",
+      "weeks": 1,
+      "cycle": 2
+    },
+    {
+      "name": "Rembrandt",
+      "start": "2026-03-16",
+      "end": "2026-03-29",
+      "weeks": 2,
+      "cycle": 3
+    },
+    {
+      "name": "Vermeer",
+      "start": "2026-03-30",
+      "end": "2026-04-12",
+      "weeks": 2,
+      "cycle": 3
+    },
+    {
+      "name": "Rubens",
+      "start": "2026-04-13",
+      "end": "2026-04-19",
+      "weeks": 1,
+      "cycle": 3
+    },
+    {
+      "name": "Velázquez",
+      "start": "2026-04-20",
+      "end": "2026-05-03",
+      "weeks": 2,
+      "cycle": 4
+    },
+    {
+      "name": "Goya",
+      "start": "2026-05-04",
+      "end": "2026-05-17",
+      "weeks": 2,
+      "cycle": 4
+    },
+    {
+      "name": "Turner",
+      "start": "2026-05-18",
+      "end": "2026-05-24",
+      "weeks": 1,
+      "cycle": 4
+    },
+    {
+      "name": "Constable",
+      "start": "2026-05-25",
+      "end": "2026-06-07",
+      "weeks": 2,
+      "cycle": 5
+    },
+    {
+      "name": "Monet",
+      "start": "2026-06-08",
+      "end": "2026-06-21",
+      "weeks": 2,
+      "cycle": 5
+    },
+    {
+      "name": "Renoir",
+      "start": "2026-06-22",
+      "end": "2026-06-28",
+      "weeks": 1,
+      "cycle": 5
+    },
+    {
+      "name": "Degas",
+      "start": "2026-06-29",
+      "end": "2026-07-12",
+      "weeks": 2,
+      "cycle": 6
+    },
+    {
+      "name": "Cézanne",
+      "start": "2026-07-13",
+      "end": "2026-07-26",
+      "weeks": 2,
+      "cycle": 6
+    },
+    {
+      "name": "Seurat",
+      "start": "2026-07-27",
+      "end": "2026-08-02",
+      "weeks": 1,
+      "cycle": 6
+    },
+    {
+      "name": "Klimt",
+      "start": "2026-08-03",
+      "end": "2026-08-16",
+      "weeks": 2,
+      "cycle": 7
+    },
+    {
+      "name": "Munch",
+      "start": "2026-08-17",
+      "end": "2026-08-30",
+      "weeks": 2,
+      "cycle": 7
+    },
+    {
+      "name": "Kahlo",
+      "start": "2026-08-31",
+      "end": "2026-09-06",
+      "weeks": 1,
+      "cycle": 7
+    },
+    {
+      "name": "Picasso",
+      "start": "2026-09-07",
+      "end": "2026-09-20",
+      "weeks": 2,
+      "cycle": 8
+    },
+    {
+      "name": "Matisse",
+      "start": "2026-09-21",
+      "end": "2026-10-04",
+      "weeks": 2,
+      "cycle": 8
+    },
+    {
+      "name": "Dalí",
+      "start": "2026-10-05",
+      "end": "2026-10-11",
+      "weeks": 1,
+      "cycle": 8
+    },
+    {
+      "name": "Magritte",
+      "start": "2026-10-12",
+      "end": "2026-10-25",
+      "weeks": 2,
+      "cycle": 9
+    },
+    {
+      "name": "Kandinsky",
+      "start": "2026-10-26",
+      "end": "2026-11-08",
+      "weeks": 2,
+      "cycle": 9
+    },
+    {
+      "name": "Hopper",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "weeks": 1,
+      "cycle": 9
+    },
+    {
+      "name": "Pollock",
+      "start": "2026-11-16",
+      "end": "2026-11-29",
+      "weeks": 2,
+      "cycle": 10
+    },
+    {
+      "name": "Rothko",
+      "start": "2026-11-30",
+      "end": "2026-12-13",
+      "weeks": 2,
+      "cycle": 10
+    },
+    {
+      "name": "Hockney",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "weeks": 1,
+      "cycle": 10
+    }
+  ]
+}
